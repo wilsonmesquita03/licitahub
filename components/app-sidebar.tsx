@@ -6,6 +6,7 @@ import {
   Loader2,
   Newspaper,
   Search,
+  Brain, // <-- import do ícone
 } from "lucide-react";
 
 import {
@@ -55,6 +56,11 @@ const items = [
     url: "/boletim",
     icon: Newspaper,
   },
+  {
+    title: "Captação Inteligente", // <-- novo item
+    url: "/captacao",
+    icon: Brain, // <-- ícone de IA
+  },
 ];
 
 export function AppSidebar() {
@@ -92,7 +98,7 @@ export function AppSidebar() {
         </SidebarGroup>
         {pathname.includes("/analyzer") && session?.data?.user && (
           <SidebarGroup>
-            <SidebarGroupLabel>Analises anteriores</SidebarGroupLabel>
+            <SidebarGroupLabel>Análises anteriores</SidebarGroupLabel>
             <SidebarGroupContent>
               <SidebarHistory user={session?.data.user} />
             </SidebarGroupContent>

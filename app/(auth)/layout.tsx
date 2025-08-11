@@ -15,7 +15,7 @@ export default function RootLayout({
             <div className="bg-primary text-primary-foreground flex size-6 items-center justify-center rounded-md">
               <Building2 className="w-4 h-4" />
             </div>
-            LicitaHub
+            START Corporate
           </Link>
         </div>
         <div className="flex flex-1 items-center justify-center">

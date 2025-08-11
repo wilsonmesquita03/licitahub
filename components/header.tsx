@@ -10,7 +10,7 @@ export function Header() {
         <Link href="/">
           <div className="w-64 flex items-center gap-2 mr-8">
             <Building2 className="h-6 w-6" />
-            <span className="font-bold text-lg">LicitaHub</span>
+            <span className="font-bold text-lg">START Corporate</span>
           </div>
         </Link>
       </div>
